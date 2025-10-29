@@ -1,0 +1,12 @@
+using minimal_api.Dominio.Dtos;
+using minimal_api.Dominio.Entidades;
+
+namespace minimal_api.Dominio.Interfaces;
+
+public interface IAdministradorServico
+{
+    Administrador? Login(LoginDto loginDto);
+    Administrador Incluir(Administrador administrador); 
+    List<Administrador>Todos(int? pagina);
+    Administrador? BuscarPorId(int id);
+}
